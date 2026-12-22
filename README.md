@@ -1,6 +1,6 @@
 # Mansib Mursalin
 
-**Data Scientist · AI/ML Engineer**
+**Data Analyst @ University of Houston · Healthcare Data Analysis & Applied AI Engineer**
 
 Houston, Texas
 
