@@ -1,6 +1,6 @@
 # Mansib Mursalin
 
-**Data Analyst @ University of Houston · Healthcare Data Analysis & Applied AI Engineer**
+**Data Analyst @ University of Houston · Healthcare Data Analysis & Applied AI Engineering**
 
 Houston, Texas
 
@@ -14,7 +14,7 @@ At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to
 
 ## Experience
 
-### The PREMIER Center, University of Houston - Researcher (Data Scientist)
+### Data Analyst - The PREMIER Center, University of Houston
 *May 2025 to Present*
 
 - Developed a data pipeline to manage the statewide distribution of 300,000+ safe drug disposal units, analyzed program reach and impact, and delivered three annual and semiannual reports to Texas Health and Human Services (HHS).
@@ -24,7 +24,7 @@ At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to
 - Implemented and maintained Salesforce CRM to centralize communications, streamline contact management, and support engagement with 800+ partners across Texas.
 
 
-### Center for Academic Support and Assessment, University of Houston - AI/ML Developer
+### AI Engineer - Center for Academic Support and Assessment, University of Houston
 *Jul 2023 to Dec 2023; Sep 2024 to Apr 2025*
 
 - Engineered a Python ETL pipeline using pandas and regular expressions (RegEx) to extract, transform, and standardize 6,500+ unstructured calculus questions for comparative model evaluation.
@@ -34,7 +34,7 @@ At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to
 - Designed and prototyped AI-powered chatbots using Botpress to streamline information access and automate responses to inquiries from University of Houston students and staff.
 
 
-### Personal Systems Group, Hewlett-Packard Inc. - AI Software Engineer Intern
+### AI Engineer Intern - Personal Systems Group, Hewlett-Packard Inc.
 *May 2024 to Aug 2024*
 
 - Developed a generative AI pipeline using Whisper and the OpenAI API to automate metadata extraction from speech transcripts and streamline training data labeling.
@@ -42,7 +42,7 @@ At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to
 - Designed and prototyped an AI-powered notepad that reduced task completion steps by 50%. Presented the prototype to senior management and submitted the innovation for internal patent review.
 
 
-### Applied Data Science Lab, University of Houston - Research Assistant
+### Research Assistant - Applied Data Science Lab, University of Houston
 *Jan 2024 to May 2024*
 
 - Optimized similarity search performance by 30× using FAISS and CUDA by developing a GPU allocation strategy based on dataset size to reduce query latency in large-scale vector databases.
@@ -66,7 +66,7 @@ At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to
 | Programming | Python, SAS, SQL, R, MATLAB, C/C++ |
 | Libraries | PyTorch, TensorFlow, Hugging Face, LlamaIndex, OpenCV, Pandas, NumPy, Scikit-Learn, SciPy, Seaborn, SHAP, SMOTE, FAISS, YOLO |
 | Skills | RAG, fine-tuning, prompt engineering, vector embeddings, vector databases, entity extraction, similarity search, text mining, topic modeling, contemporary ML algorithms, patient cohort building, ETL pipelines, feature engineering |
-| Cloud and Tools | Microsoft Azure, Snowflake, GitHub, Salesforce, OpenAI API, Google Gemini API, Claude API, Qualtrics, Excel, Notion |
+| Cloud and Tools | Microsoft Azure, Snowflake, GitHub, Salesforce, OpenAI API, Google Gemini API, Claude API, Qualtrics, Excel, Notion, Miro |
 | Operating Systems | Windows, Linux, macOS |
 | Languages | English and Bengali (fluent); Arabic, Urdu, Hindi, and Spanish |
 
@@ -90,7 +90,7 @@ At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to
 
 ## Leadership and Community
 
-- **Vice President & Cofounder**, Future Founders, University of Houston - hosted founder talks and led AI tools workshops.
+- **Vice President & Co-founder**, Future Founders, University of Houston - hosted founder talks and led AI tools workshops.
 - **Artist Collaborator**, The Artists' Corner at ISHO - partnered on ISHO's Artists' Club initiative; work has been exhibited and sold through ISHO stores and recognized by *The Daily Star* - the leading English newspaper in Bangladesh.
 - **Volunteer**, The Beacon Homeless Services - supported meal preparation and service for 100+ guests.
 
