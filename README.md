@@ -6,37 +6,48 @@ Houston, Texas
 
 ## About
 
-AI, ML, and Data Science professional with 3+ years of experience across higher education, healthcare analytics, research, and big tech. Experienced in developing and implementing data-driven and AI-enabled solutions. Strong partner for technology leaders translating emerging AI capabilities into reliable, measurable solutions.
+I’m driven by curiosity, a love for problem-solving, and a desire to make a meaningful difference in people’s lives. My passion lies at the intersection of healthcare, data, and artificial intelligence, where I believe some of the most meaningful opportunities for innovation exist.
+
+What excites me most is the ability to uncover the stories behind data and build solutions that make healthcare more informed, accessible, and human-centered. I enjoy asking questions, challenging assumptions, and finding simpler ways to solve complex problems.
+
+At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to bridge the gap between technology and healthcare, bringing people, ideas, and innovation together to create lasting impact.
 
 ## Experience
 
 ### The PREMIER Center, University of Houston - Researcher (Data Scientist)
 *May 2025 to Present*
 
-- Partnered with Texas Health and Human Services to analyze the distribution and impact of safe drug disposal units across Texas; delivered three reports. Used Python.
-- Built ETL pipelines in Snowflake to integrate MarketScan-Veradigm linked claims-HER data for research, analytics, and reporting. Used Python, SQL, and SAS.
-- Lead implementation and ongoing maintenance of Salesforce CRM, improving contact management for the research center.
+- Developed a data pipeline to manage the statewide distribution of 300,000+ safe drug disposal units, analyzed program reach and impact, and delivered three annual and semiannual reports to Texas Health and Human Services (HHS).
+
+- Engineered ETL pipelines using SQL, Python, and SAS to extract and transform linked MarketScan claims and electronic health record (EHR) data from Snowflake for 16 million+ patients, leveraging standardized medical coding systems (RxNorm, ICD-10-CM, and LOINC) to support public health research.
+
+- Implemented and maintained Salesforce CRM to centralize communications, streamline contact management, and support engagement with 800+ partners across Texas.
 
 
 ### Center for Academic Support and Assessment, University of Houston - AI/ML Developer
 *Jul 2023 to Dec 2023; Sep 2024 to Apr 2025*
 
-- Engineered an ETL pipeline to process and analyze 6,500+ calculus questions and an LLM benchmarking framework integrating OpenAI, Claude, Google Gemini, and Ollama; presented findings at EDUCAUSE 2026. Used Python, RegEx.
-- Designed and prototyped AI chatbots for UH students and staff using Botpress to reduce response times and improve user satisfaction.
+- Engineered a Python ETL pipeline using pandas and regular expressions (RegEx) to extract, transform, and standardize 6,500+ unstructured calculus questions for comparative model evaluation.
+
+- Designed and implemented a benchmarking framework to evaluate 25+ large language models (LLMs) across OpenAI, Claude, Gemini, and Ollama, presenting findings at the 2026 EDUCAUSE Annual Conference.
+
+- Designed and prototyped AI-powered chatbots using Botpress to streamline information access and automate responses to inquiries from University of Houston students and staff.
 
 
 ### Personal Systems Group, Hewlett-Packard Inc. - AI Software Engineer Intern
 *May 2024 to Aug 2024*
 
-- Designed and prototyped an AI-powered notepad, under internal patent review, that automated cognitive tasks and reduced user steps by 50%. Selected among top interns to present project findings to senior management. Used Python.
-- Built an LLM-assisted metadata extraction pipeline for speech-to-text transcriptions using OpenAI API, Whisper, LlamaIndex, and Hugging Face.
+- Developed a generative AI pipeline using Whisper and the OpenAI API to automate metadata extraction from speech transcripts and streamline training data labeling.
+
+- Designed and prototyped an AI-powered notepad that reduced task completion steps by 50%. Presented the prototype to senior management and submitted the innovation for internal patent review.
 
 
 ### Applied Data Science Lab, University of Houston - Research Assistant
 *Jan 2024 to May 2024*
 
-- Improved similarity-search performance 30x using FAISS and CUDA on HPC clusters by optimizing GPU-switching thresholds based on dataset size.
-- Developed RAG pipelines and fine-tuned open-source LLMs with PyTorch and Hugging Face to evaluate model performance.
+- Optimized similarity search performance by 30× using FAISS and CUDA by developing a GPU allocation strategy based on dataset size to reduce query latency in large-scale vector databases.
+
+- Fine-tuned open-source large language models (LLMs) using PyTorch and Hugging Face, applying both instruction and non-instruction fine-tuning techniques to evaluate model performance across AI applications.
 
 
 ## Education
