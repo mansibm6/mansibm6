@@ -2,7 +2,7 @@
 
 **Healthcare Data Analyst & AI Engineer** · University of Houston · Houston, TX
 
-[LinkedIn](https://www.linkedin.com/in/mansibm6/) · [ORCID](https://orcid.org/0009-0003-8371-1165) · [Email](mailto:mansibm6@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mansibm6/) · [ORCID](https://orcid.org/0009-0003-8371-1165) · [Email](mailto:mansibm6@gmail.com) · [Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&user=FrIcqKQAAAAJ&gmla=AKzYXQ0NCXOs6T1CD5tY7GdUJ1euE2FS3IQ4qGiPQx3hHgFBthETQjSkatBW7RXvYIOn8w22aSp7Oh0O4t1g5e_OoQ7JAeHcWtnd_NvzUaGPqQIqeA)
 
 I’m driven by curiosity, a love for problem-solving, and a desire to make a meaningful difference in people’s lives. My passion lies at the intersection of healthcare, data, and artificial intelligence, where I believe some of the most meaningful opportunities for innovation exist.
 What excites me most is the ability to uncover the stories behind data and build solutions that make healthcare more informed, accessible, and human-centered. I enjoy asking questions, challenging assumptions, and finding simpler ways to solve complex problems.
@@ -50,14 +50,6 @@ At **EDUCAUSE 2026 Annual Conference**, I presented [Online Math MCQs Are Obsole
 - American Medical Informatics Association - Early Career Member
 - EDUCAUSE - Member
 - National Society of Black Engineers - Collegiate Member
-
-## Socials: 
-* [Github](https://github.com/mansibm6)
-* [Kaggle](https://www.kaggle.com/mansibmursalin)
-* [LinkedIn](https://www.linkedin.com/in/mansibm6/)
-* [Email](mansibm6@gmail.com)
-* [Google Scholar](https://scholar.google.com/citations?view_op=list_works&hl=en&user=FrIcqKQAAAAJ&gmla=AKzYXQ0NCXOs6T1CD5tY7GdUJ1euE2FS3IQ4qGiPQx3hHgFBthETQjSkatBW7RXvYIOn8w22aSp7Oh0O4t1g5e_OoQ7JAeHcWtnd_NvzUaGPqQIqeA)
-* [ORCID](https://orcid.org/my-orcid?orcid=0009-0003-8371-1165)
 
 ## Beyond work
 
