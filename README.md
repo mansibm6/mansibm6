@@ -25,7 +25,7 @@ At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to
 - **GPU Computing** — Made similarity search **30× faster** by matching GPU allocation to dataset size with FAISS and CUDA.
 - **Product Development** — Prototyped an AI notepad that cut the number of steps needed to complete tasks by **50%**.
 
-## Tools I Use
+## Tools and Standards
 
 | Area | Tools and Standards |
 | --- | --- |
