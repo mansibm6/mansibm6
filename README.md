@@ -29,7 +29,7 @@ At heart, I’m a lifelong learner, a builder, and an aspiring leader. I hope to
 
 | Area | Tools and Standards |
 | --- | --- |
-| Healthcare Analytics | SQL, Python, SAS, Excel, Matplotlib, Seaborn, SciPy, Power BI, Jira, Kanban Board, Miro, Snowflake, ICD-10-CM, RxNorm, LOINC, CPT/HCPCS, SNOMED-CT, HIPAA, IRB  |
+| Healthcare Analytics | SQL, Python, SAS, Excel, Matplotlib, Seaborn, SciPy, Power BI, Jira, Kanban Board, Notion, Miro, Salesforce, Snowflake, ICD-10-CM, RxNorm, LOINC, CPT/HCPCS, SNOMED-CT, HIPAA, IRB  |
 | AI Engineering | Pandas, NumPy, RegEx, PyTorch, Hugging Face, OpenAI API, FAISS, CUDA, TensorFlow, Ollama, Scikit-Learn, Matplotlib, SciPy, Seaborn, RAG, Fine-Tuning, Vector Databases, Similarity Search, Topic Modeling, Entity Extraction, Natural Language Processing, Benchmarking, Evaluation, Chatbot Development, MS Azure |
 
 ## Research and Presentations
